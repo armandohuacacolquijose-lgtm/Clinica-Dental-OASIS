@@ -154,12 +154,31 @@ section:last-of-type img {
     }
 }
 
-@media (max-width: 480px) {
-    header h1 {
-        font-size: 1.8rem;
-    }
+@media (max-width: 768px) {
 
-    section h2 {
-        font-size: 1.6rem;
-    }
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav a {
+    padding: 8px 0;
+    font-size: 1rem;
+  }
+
+  section > div {
+    flex-direction: column;
+  }
+
+  section > div > div {
+    width: 100%;
+  }
+
+  h2 {
+    text-align: center;
+  }
 }
